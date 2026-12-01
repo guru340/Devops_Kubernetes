@@ -16,7 +16,7 @@ The repository focuses on practical DevOps and Kubernetes concepts, including:
 - Exploring AWS-related deployment configurations.
 - Understanding multi-service application deployment.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
