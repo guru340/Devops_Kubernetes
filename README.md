@@ -59,7 +59,7 @@ Devops_Kubernetes/
     └── hello-spring/
 ```
 
-## ⚙️ Features & Implementations
+## Features & Implementations
 
 ### 1. Kubernetes Deployment
 
